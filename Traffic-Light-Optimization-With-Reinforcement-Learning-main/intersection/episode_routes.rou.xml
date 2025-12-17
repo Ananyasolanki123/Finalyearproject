@@ -1,0 +1,66 @@
+<routes>
+            <vType accel="1.0" decel="4.5" id="standard_car" length="5.0" minGap="2.5" maxSpeed="25" sigma="0.5" />
+
+            <route id="W_N" edges="W2TL TL2N"/>
+            <route id="W_E" edges="W2TL TL2E"/>
+            <route id="W_S" edges="W2TL TL2S"/>
+            <route id="N_W" edges="N2TL TL2W"/>
+            <route id="N_E" edges="N2TL TL2E"/>
+            <route id="N_S" edges="N2TL TL2S"/>
+            <route id="E_W" edges="E2TL TL2W"/>
+            <route id="E_N" edges="E2TL TL2N"/>
+            <route id="E_S" edges="E2TL TL2S"/>
+            <route id="S_W" edges="S2TL TL2W"/>
+            <route id="S_N" edges="S2TL TL2N"/>
+            <route id="S_E" edges="S2TL TL2E"/>
+    <vehicle id="W_E_0" type="standard_car" route="W_E" depart="19.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_1" type="standard_car" route="N_S" depart="20.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_2" type="standard_car" route="E_W" depart="33.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_N_3" type="standard_car" route="S_N" depart="48.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_4" type="standard_car" route="N_S" depart="52.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_5" type="standard_car" route="E_W" depart="57.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_W_6" type="standard_car" route="S_W" depart="64.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_7" type="standard_car" route="E_W" depart="67.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_E_8" type="standard_car" route="S_E" depart="69.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_9" type="standard_car" route="N_S" depart="73.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_E_10" type="standard_car" route="W_E" depart="76.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_W_11" type="standard_car" route="S_W" depart="81.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_W_12" type="standard_car" route="N_W" depart="84.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_13" type="standard_car" route="N_S" depart="90.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_14" type="standard_car" route="E_W" depart="94.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_W_15" type="standard_car" route="S_W" depart="95.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_16" type="standard_car" route="N_S" depart="96.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_E_17" type="standard_car" route="W_E" depart="110.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_N_18" type="standard_car" route="W_N" depart="116.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_19" type="standard_car" route="N_S" depart="122.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_N_20" type="standard_car" route="S_N" depart="124.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_S_21" type="standard_car" route="W_S" depart="128.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_22" type="standard_car" route="N_S" depart="131.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_23" type="standard_car" route="E_W" depart="133.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_E_24" type="standard_car" route="W_E" depart="139.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_25" type="standard_car" route="E_W" depart="141.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_S_26" type="standard_car" route="W_S" depart="142.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_27" type="standard_car" route="N_S" depart="150.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_N_28" type="standard_car" route="S_N" depart="162.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_29" type="standard_car" route="E_W" depart="167.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_S_30" type="standard_car" route="W_S" depart="170.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_W_31" type="standard_car" route="S_W" depart="170.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_E_32" type="standard_car" route="W_E" depart="183.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_E_33" type="standard_car" route="W_E" depart="187.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_N_34" type="standard_car" route="E_N" depart="205.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_35" type="standard_car" route="N_S" depart="210.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_E_36" type="standard_car" route="W_E" depart="212.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_37" type="standard_car" route="E_W" depart="214.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_E_38" type="standard_car" route="S_E" depart="219.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_E_39" type="standard_car" route="N_E" depart="221.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_E_40" type="standard_car" route="S_E" depart="224.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_E_41" type="standard_car" route="W_E" depart="224.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_42" type="standard_car" route="E_W" depart="238.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_43" type="standard_car" route="N_S" depart="249.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_44" type="standard_car" route="N_S" depart="263.0" departLane="random" departSpeed="10" />
+    <vehicle id="W_S_45" type="standard_car" route="W_S" depart="267.0" departLane="random" departSpeed="10" />
+    <vehicle id="N_S_46" type="standard_car" route="N_S" depart="275.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_W_47" type="standard_car" route="S_W" depart="276.0" departLane="random" departSpeed="10" />
+    <vehicle id="S_N_48" type="standard_car" route="S_N" depart="281.0" departLane="random" departSpeed="10" />
+    <vehicle id="E_W_49" type="standard_car" route="E_W" depart="341.0" departLane="random" departSpeed="10" />
+</routes>
